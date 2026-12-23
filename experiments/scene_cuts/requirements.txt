@@ -1,0 +1,4 @@
+numpy==2.2.6
+scenedetect==0.6.7.1
+opencv-python-headless==4.11.0.86
+matplotlib==3.10.3
